@@ -4,7 +4,7 @@ Autonomous obstacle-avoidance robot car built with an Arduino Uno, an HC-SR04 ul
 
 ## Contents
 
-- **`Obstacle Avoidance Robot Car.pdf`** - Full write-up covering the design, circuit, code, testing, and results.
+- **`Obstacle_Avoidance_Robot_Car.pdf`** - Full write-up covering the design, circuit, code, testing, and results.
 - **`Obstacle Avoidance Robot Car.ino`** - Arduino sketch that runs the robot.
 
 ## Built With
